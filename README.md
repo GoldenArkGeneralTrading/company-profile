@@ -103,26 +103,26 @@ Golden Ark Reserve publishes institutional market notes on physical gold acquisi
 
 **Golden Ark General Trading (FZC) LLC — Oman (principal operating and contracting entity)**
 
-- Commercial Registration (CR, Oman): **[1603777](https://www.business.gov.om/portal/searchEstablishments)**
-- LEI: **[98450040E688696D1C47](https://search.gleif.org/#/record/98450040E688696D1C47)**
-- LSEG / Refinitiv PermID: **[5097108870](https://permid.org/1-5097108870)**
-- D-U-N-S: **[85-040-3724](https://www.dnb.com/business-directory/company-profiles.golden_ark_general_trading_%28fzc%29_llc.27c9884a53c24d7767127fdcd1ce8dad.html)**
-- Bloomberg Company ID (BBID): **[72802597](https://goldenarkreserve.com/about/company-profile-golden-ark-reserve/#:~:text=72802597)**
-- FIGI: **BBG01Z7MFQM7**
-- FactSet Entity ID: **132BDH-E**
-- S&P Capital IQ Company ID: **[1975094363](https://www.capitaliq.com/CIQDotNet/company/tearsheet.aspx?companyid=1975094363)**
-- BvD ID: **OMLEI3180174**
-- Diligencia ID (ClarifiedBy): **OM23552193**
-- ISNI: **[0000000529692415](https://isni.org/isni/0000000529692415)**
+- Commercial Registration (CR, Oman): [1603777](https://www.business.gov.om/portal/searchEstablishments)
+- LEI: [98450040E688696D1C47](https://search.gleif.org/#/record/98450040E688696D1C47)
+- LSEG / Refinitiv PermID: [5097108870](https://permid.org/1-5097108870)
+- D-U-N-S: [85-040-3724](https://www.dnb.com/business-directory/company-profiles.golden_ark_general_trading_%28fzc%29_llc.27c9884a53c24d7767127fdcd1ce8dad.html)
+- Bloomberg Company ID (BBID): [72802597](https://goldenarkreserve.com/about/company-profile-golden-ark-reserve/#:~:text=72802597)
+- FIGI: BBG01Z7MFQM7
+- FactSet Entity ID: 132BDH-E
+- S&P Capital IQ Company ID: [1975094363](https://www.capitaliq.com/CIQDotNet/company/tearsheet.aspx?companyid=1975094363)
+- BvD ID: OMLEI3180174
+- Diligencia ID (ClarifiedBy): OM23552193
+- ISNI: [0000000529692415](https://isni.org/isni/0000000529692415)
 
 **Golden Ark Reserve Limited — Hong Kong (wholly-owned subsidiary)**
 
-- Business Registration (BR, Hong Kong): **[81486435](https://lei.bloomberg.com/leis/view/25490075P111ZCBZ6073)**
-- LEI: **[25490075P111ZCBZ6073](https://search.gleif.org/#/record/25490075P111ZCBZ6073)**
-- LSEG / Refinitiv PermID: **[6000514681](https://permid.org/1-6000514681)**
-- D-U-N-S: **[37-437-5370](https://www.dnb.com/business-directory/company-profiles/golden-ark-reserve-limited.87f82b381d626e13faf426079c8aa720)**
-- S&P Capital IQ Company ID: **[2028901820](https://www.capitaliq.com/CIQDotNet/company/tearsheet.aspx?companyid=2028901820)**
-- BvD ID: **HKLEI3504211**
+- Business Registration (BR, Hong Kong): [81486435](https://lei.bloomberg.com/leis/view/25490075P111ZCBZ6073)
+- LEI: [25490075P111ZCBZ6073](https://search.gleif.org/#/record/25490075P111ZCBZ6073)
+- LSEG / Refinitiv PermID: [6000514681](https://permid.org/1-6000514681)
+- D-U-N-S: [37-437-5370](https://www.dnb.com/business-directory/company-profiles/golden-ark-reserve-limited.87f82b381d626e13faf426079c8aa720)
+- S&P Capital IQ Company ID: [2028901820](https://www.capitaliq.com/CIQDotNet/company/tearsheet.aspx?companyid=2028901820)
+- BvD ID: HKLEI3504211
 - GLEIF relationship (Level 2): directly and ultimately consolidated by Golden Ark General Trading (FZC) LLC (LEI 98450040E688696D1C47)
 
 ---
