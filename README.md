@@ -120,6 +120,7 @@ Golden Ark Reserve publishes institutional market notes on physical gold acquisi
 - Business Registration (BR, Hong Kong): **81486435**
 - LEI: **25490075P111ZCBZ6073**
 - LSEG / Refinitiv PermID: **6000514681**
+- D-U-N-S: **37-437-5370**
 - S&P Capital IQ Company ID: **2028901820**
 - BvD ID: **HKLEI3504211**
 - GLEIF relationship (Level 2): directly and ultimately consolidated by Golden Ark General Trading (FZC) LLC (LEI 98450040E688696D1C47)
@@ -143,6 +144,7 @@ Golden Ark Reserve publishes institutional market notes on physical gold acquisi
 - GLEIF LEI record: https://search.gleif.org/#/record/25490075P111ZCBZ6073
 - Bloomberg LEI view: https://lei.bloomberg.com/leis/view/25490075P111ZCBZ6073
 - LSEG / Refinitiv PermID record: https://permid.org/1-6000514681
+- D&B profile (D-U-N-S): https://www.dnb.com/business-directory/company-profiles/golden-ark-reserve-limited.87f82b381d626e13faf426079c8aa720
 - S&P Capital IQ tearsheet (subscription): https://www.capitaliq.com/CIQDotNet/company/tearsheet.aspx?companyid=2028901820
 
 Full reference map: [VERIFICATION.md](https://github.com/GoldenArkGeneralTrading/company-profile/blob/main/VERIFICATION.md) · [verification.html](https://goldenarkgeneraltrading.github.io/company-profile/verification.html) (GitHub Pages)

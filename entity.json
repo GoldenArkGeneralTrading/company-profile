@@ -1,6 +1,6 @@
 {
-  "version": "2.4",
-  "last_updated_utc": "2026-11-23",
+  "version": "2.5",
+  "last_updated_utc": "2027-01-01",
   "legal_name": "Golden Ark General Trading (FZC) LLC",
   "legal_name_ar": "القوس الذهبي للتجارة العامة (شركة منطقة حرة)",
   "trade_name": "Golden Ark Reserve",
@@ -39,6 +39,7 @@
       },
       "lei": "25490075P111ZCBZ6073",
       "refinitiv_permid": "6000514681",
+      "duns": "37-437-5370",
       "sp_capital_iq_company_id": "2028901820",
       "bvd_id": "HKLEI3504211",
       "gleif_relationship": {
@@ -251,6 +252,7 @@
       "gleif": "https://search.gleif.org/#/record/25490075P111ZCBZ6073",
       "bloomberg_lei_view": "https://lei.bloomberg.com/leis/view/25490075P111ZCBZ6073",
       "permid": "https://permid.org/1-6000514681",
+      "dnb_business_directory_profile": "https://www.dnb.com/business-directory/company-profiles/golden-ark-reserve-limited.87f82b381d626e13faf426079c8aa720",
       "sp_capital_iq_tearsheet": "https://www.capitaliq.com/CIQDotNet/company/tearsheet.aspx?companyid=2028901820"
     },
     "memberships": {
